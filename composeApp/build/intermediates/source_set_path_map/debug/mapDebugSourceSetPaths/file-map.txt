@@ -1,0 +1,60 @@
+com.salaheddine.vitaltrack.composeApp-lifecycle-livedata-2.9.2-0 C:\Users\medbo\.gradle\caches\8.14.3\transforms\0e4d162095ef26969d28b8b3dec7c447\transformed\lifecycle-livedata-2.9.2\res
+com.salaheddine.vitaltrack.composeApp-play-services-auth-20.7.0-1 C:\Users\medbo\.gradle\caches\8.14.3\transforms\0eb61238ffa87c7adae9ec75f9dc2e61\transformed\play-services-auth-20.7.0\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-runtime-compose-release-2 C:\Users\medbo\.gradle\caches\8.14.3\transforms\1872ab56d2444f8ab0f40433b9b7f21e\transformed\lifecycle-runtime-compose-release\res
+com.salaheddine.vitaltrack.composeApp-customview-poolingcontainer-1.0.0-3 C:\Users\medbo\.gradle\caches\8.14.3\transforms\22a430d013b263c6b450caba24d10c5b\transformed\customview-poolingcontainer-1.0.0\res
+com.salaheddine.vitaltrack.composeApp-graphics-path-1.0.1-4 C:\Users\medbo\.gradle\caches\8.14.3\transforms\23168ecaae70ea60fa214123f614faee\transformed\graphics-path-1.0.1\res
+com.salaheddine.vitaltrack.composeApp-core-runtime-2.2.0-5 C:\Users\medbo\.gradle\caches\8.14.3\transforms\2fffa62f0ab7905e2a355980c6ae34af\transformed\core-runtime-2.2.0\res
+com.salaheddine.vitaltrack.composeApp-savedstate-compose-release-6 C:\Users\medbo\.gradle\caches\8.14.3\transforms\365a25ee3d04077fb396facc6cf34b3e\transformed\savedstate-compose-release\res
+com.salaheddine.vitaltrack.composeApp-ui-backhandler-debug-7 C:\Users\medbo\.gradle\caches\8.14.3\transforms\36a34586bff7e6126cc512b5e692bd5c\transformed\ui-backhandler-debug\res
+com.salaheddine.vitaltrack.composeApp-startup-runtime-1.1.1-8 C:\Users\medbo\.gradle\caches\8.14.3\transforms\3d59312ed5b3251f859bd6009147c515\transformed\startup-runtime-1.1.1\res
+com.salaheddine.vitaltrack.composeApp-activity-compose-1.11.0-9 C:\Users\medbo\.gradle\caches\8.14.3\transforms\3d924cbfab69f76aaeb3f50785d11223\transformed\activity-compose-1.11.0\res
+com.salaheddine.vitaltrack.composeApp-browser-1.4.0-10 C:\Users\medbo\.gradle\caches\8.14.3\transforms\442265fa6b061422c1e18afac982594c\transformed\browser-1.4.0\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-viewmodel-release-11 C:\Users\medbo\.gradle\caches\8.14.3\transforms\47a0d807a724251ac127d4f2de09eb84\transformed\lifecycle-viewmodel-release\res
+com.salaheddine.vitaltrack.composeApp-core-splashscreen-1.0.0-12 C:\Users\medbo\.gradle\caches\8.14.3\transforms\4ad4241a1833db9121bfdbc3488227a6\transformed\core-splashscreen-1.0.0\res
+com.salaheddine.vitaltrack.composeApp-activity-1.11.0-13 C:\Users\medbo\.gradle\caches\8.14.3\transforms\5195579121ab45c2bb88871cea9be350\transformed\activity-1.11.0\res
+com.salaheddine.vitaltrack.composeApp-activity-ktx-1.11.0-14 C:\Users\medbo\.gradle\caches\8.14.3\transforms\53c1bbcbd9011cdf8880aec35ff57bf0\transformed\activity-ktx-1.11.0\res
+com.salaheddine.vitaltrack.composeApp-ui-release-15 C:\Users\medbo\.gradle\caches\8.14.3\transforms\54618223b0bcfd3bc37756e47b103b1d\transformed\ui-release\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-runtime-release-16 C:\Users\medbo\.gradle\caches\8.14.3\transforms\5c61cae5aa40259ea01f1983fc6b624b\transformed\lifecycle-runtime-release\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-livedata-core-2.9.2-17 C:\Users\medbo\.gradle\caches\8.14.3\transforms\5e1db4a231c258af87bf4da56ba20605\transformed\lifecycle-livedata-core-2.9.2\res
+com.salaheddine.vitaltrack.composeApp-datastore-preferences-release-18 C:\Users\medbo\.gradle\caches\8.14.3\transforms\61e44b5a29a23d3ea47323bd6ea6b23e\transformed\datastore-preferences-release\res
+com.salaheddine.vitaltrack.composeApp-savedstate-ktx-1.3.1-19 C:\Users\medbo\.gradle\caches\8.14.3\transforms\64a9be91bb2874b0177f0d0eb5a260b9\transformed\savedstate-ktx-1.3.1\res
+com.salaheddine.vitaltrack.composeApp-credentials-1.2.0-rc01-20 C:\Users\medbo\.gradle\caches\8.14.3\transforms\665de7a7f6b545d26da44ff645a6c6d8\transformed\credentials-1.2.0-rc01\res
+com.salaheddine.vitaltrack.composeApp-core-viewtree-1.0.0-21 C:\Users\medbo\.gradle\caches\8.14.3\transforms\6e2faeb403dace29572617bf490a21ff\transformed\core-viewtree-1.0.0\res
+com.salaheddine.vitaltrack.composeApp-datastore-release-22 C:\Users\medbo\.gradle\caches\8.14.3\transforms\6fb2e9735ebb1df53230c77089251c7b\transformed\datastore-release\res
+com.salaheddine.vitaltrack.composeApp-emoji2-1.4.0-23 C:\Users\medbo\.gradle\caches\8.14.3\transforms\7204a8b43e7baa3e4c217c4121859e71\transformed\emoji2-1.4.0\res
+com.salaheddine.vitaltrack.composeApp-core-ktx-1.15.0-24 C:\Users\medbo\.gradle\caches\8.14.3\transforms\7835fcb735464ce2727c1d92189c4d1f\transformed\core-ktx-1.15.0\res
+com.salaheddine.vitaltrack.composeApp-ui-graphics-release-25 C:\Users\medbo\.gradle\caches\8.14.3\transforms\7c3c661929b0eb0509b253f33a8a8c60\transformed\ui-graphics-release\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-livedata-core-ktx-2.9.2-26 C:\Users\medbo\.gradle\caches\8.14.3\transforms\86eb3404b3bd6d1c51076983470d2464\transformed\lifecycle-livedata-core-ktx-2.9.2\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-viewmodel-savedstate-release-27 C:\Users\medbo\.gradle\caches\8.14.3\transforms\8b686721d45071cd33912592653d7a70\transformed\lifecycle-viewmodel-savedstate-release\res
+com.salaheddine.vitaltrack.composeApp-material-icons-extended-release-28 C:\Users\medbo\.gradle\caches\8.14.3\transforms\93dc8336b0344bea60eeebd8dc025c0e\transformed\material-icons-extended-release\res
+com.salaheddine.vitaltrack.composeApp-play-services-base-18.1.0-29 C:\Users\medbo\.gradle\caches\8.14.3\transforms\9da954d2efa6c3406cec4de198ae737f\transformed\play-services-base-18.1.0\res
+com.salaheddine.vitaltrack.composeApp-core-common-2.0.3-30 C:\Users\medbo\.gradle\caches\8.14.3\transforms\a42de14ce4d3d53c2f468afd96933487\transformed\core-common-2.0.3\res
+com.salaheddine.vitaltrack.composeApp-material-1.0.0-31 C:\Users\medbo\.gradle\caches\8.14.3\transforms\ada464d87666aabd001a5400c5588914\transformed\material-1.0.0\res
+com.salaheddine.vitaltrack.composeApp-firebase-common-22.0.1-32 C:\Users\medbo\.gradle\caches\8.14.3\transforms\ade9d5fc70ed4951495f5307d4549b60\transformed\firebase-common-22.0.1\res
+com.salaheddine.vitaltrack.composeApp-material-icons-core-release-33 C:\Users\medbo\.gradle\caches\8.14.3\transforms\af918da69a0082ede2faa38ea2f6cf0f\transformed\material-icons-core-release\res
+com.salaheddine.vitaltrack.composeApp-foundation-release-34 C:\Users\medbo\.gradle\caches\8.14.3\transforms\b0f64e989ed123770d7b7f6705ffca83\transformed\foundation-release\res
+com.salaheddine.vitaltrack.composeApp-profileinstaller-1.4.0-35 C:\Users\medbo\.gradle\caches\8.14.3\transforms\b6f6fc6ed29b685e1c993c5ce9cbba9f\transformed\profileinstaller-1.4.0\res
+com.salaheddine.vitaltrack.composeApp-material-ripple-release-36 C:\Users\medbo\.gradle\caches\8.14.3\transforms\b80bca7eef4135082d4aab166e473ad6\transformed\material-ripple-release\res
+com.salaheddine.vitaltrack.composeApp-datastore-core-release-37 C:\Users\medbo\.gradle\caches\8.14.3\transforms\b9543a47db98be1d037300fbcef33896\transformed\datastore-core-release\res
+com.salaheddine.vitaltrack.composeApp-play-services-basement-18.4.0-38 C:\Users\medbo\.gradle\caches\8.14.3\transforms\bea24ccf3b547b622eb7ce3388ca1663\transformed\play-services-basement-18.4.0\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-process-2.9.2-39 C:\Users\medbo\.gradle\caches\8.14.3\transforms\db6da079970de479695e939c74091aec\transformed\lifecycle-process-2.9.2\res
+com.salaheddine.vitaltrack.composeApp-datastore-preferences-core-release-40 C:\Users\medbo\.gradle\caches\8.14.3\transforms\dc4d452eb9df1969a6d0a5e8c05ef10f\transformed\datastore-preferences-core-release\res
+com.salaheddine.vitaltrack.composeApp-annotation-experimental-1.4.1-41 C:\Users\medbo\.gradle\caches\8.14.3\transforms\ea2766e077216d241fe6043f705da2a4\transformed\annotation-experimental-1.4.1\res
+com.salaheddine.vitaltrack.composeApp-credentials-play-services-auth-1.2.0-rc01-42 C:\Users\medbo\.gradle\caches\8.14.3\transforms\ece5913057faae20af9e2bc58fd391d1\transformed\credentials-play-services-auth-1.2.0-rc01\res
+com.salaheddine.vitaltrack.composeApp-core-1.15.0-43 C:\Users\medbo\.gradle\caches\8.14.3\transforms\f3e09ed92f32cc76e6265ce19eac2715\transformed\core-1.15.0\res
+com.salaheddine.vitaltrack.composeApp-savedstate-release-44 C:\Users\medbo\.gradle\caches\8.14.3\transforms\f530d61d5b78ad38d287990073eb0f42\transformed\savedstate-release\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-viewmodel-ktx-2.9.2-45 C:\Users\medbo\.gradle\caches\8.14.3\transforms\f80291a79f569c4c3a232f7f81edfc25\transformed\lifecycle-viewmodel-ktx-2.9.2\res
+com.salaheddine.vitaltrack.composeApp-lifecycle-viewmodel-compose-release-46 C:\Users\medbo\.gradle\caches\8.14.3\transforms\f8072a55f37975795c374eef792c9881\transformed\lifecycle-viewmodel-compose-release\res
+com.salaheddine.vitaltrack.composeApp-tracing-1.2.0-47 C:\Users\medbo\.gradle\caches\8.14.3\transforms\f88dd73c098125d676c84a30a0d01452\transformed\tracing-1.2.0\res
+com.salaheddine.vitaltrack.composeApp-material3-release-48 C:\Users\medbo\.gradle\caches\8.14.3\transforms\f8b77adbe82267f8900eedd7028415db\transformed\material3-release\res
+com.salaheddine.vitaltrack.composeApp-pngs-49 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\generated\res\pngs\debug
+com.salaheddine.vitaltrack.composeApp-res-50 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\generated\res\processDebugGoogleServices
+com.salaheddine.vitaltrack.composeApp-resValues-51 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\generated\res\resValues\debug
+com.salaheddine.vitaltrack.composeApp-updated_navigation_xml-52 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\generated\updated_navigation_xml\debug
+com.salaheddine.vitaltrack.composeApp-packageDebugResources-53 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.salaheddine.vitaltrack.composeApp-packageDebugResources-54 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.salaheddine.vitaltrack.composeApp-debug-55 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\build\intermediates\merged_res\debug\mergeDebugResources
+com.salaheddine.vitaltrack.composeApp-androidDebug-56 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\src\androidDebug\res
+com.salaheddine.vitaltrack.composeApp-androidMain-57 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\src\androidMain\res
+com.salaheddine.vitaltrack.composeApp-debug-58 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\src\debug\res
+com.salaheddine.vitaltrack.composeApp-main-59 D:\M1 dev log 2526\dev mobile\projet dev mobile\VitalTrack_clean\VitalTrack_v2-main\VitalTrack-clean\composeApp\src\main\res

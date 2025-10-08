@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/VitalTrack-V2.iml" filepath="$PROJECT_DIR$/.idea/modules/VitalTrack-V2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.appleMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.appleMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.appleTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.appleTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.commonMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.commonMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.commonTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.commonTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosArm64Main.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosArm64Main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosArm64Test.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosArm64Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosSimulatorArm64Main.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosSimulatorArm64Main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosSimulatorArm64Test.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosSimulatorArm64Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.iosTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.main.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.nativeMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.nativeMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.nativeTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.nativeTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/VitalTrack-V2.composeApp.unitTest.iml" />
+    </modules>
+  </component>
+</project>
